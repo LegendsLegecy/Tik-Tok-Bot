@@ -1,0 +1,46 @@
+# Privacy Policy for TikTok Auto-Uploader
+
+**Last Updated:** 10 December 2025
+
+## 1. Information We Collect
+The Application collects and processes:
+- **TikTok Access Token:** OAuth token for API access (stored locally on your device)
+- **Content Metadata:** Video titles, descriptions, hashtags, scheduling preferences
+- **Application Logs:** Technical logs for debugging (stored locally)
+
+## 2. Data Storage & Security
+- All data remains on your local computer unless explicitly uploaded to TikTok
+- No personal data is transmitted to our servers
+- TikTok credentials are handled via OAuth and never stored by us
+- Local data is protected by your computer's security measures
+
+## 3. Data Sharing with Third Parties
+- **TikTok, Inc.:** We transmit only the content you choose to upload via their official API
+- **No other third parties:** We do not sell, rent, or share your data with any other services
+
+## 4. TikTok API Data Usage
+We comply with TikTok's Platform Privacy Requirements:
+- We only request minimum necessary permissions (`video.upload`)
+- We access your account only for content publishing purposes
+- We do not access your follower list, messages, or profile data beyond what's needed for uploads
+
+## 5. Data Retention
+- Local application data persists until you uninstall the Application
+- TikTok retains uploaded content according to their policies
+- You can revoke API access anytime via TikTok's settings
+
+## 6. Your Rights
+You have the right to:
+- Access and delete local data via application settings
+- Revoke TikTok API access at any time
+- Export your scheduling data from local storage
+- Cease using the application and delete all local files
+
+## 7. Children's Privacy
+The Application is not intended for users under 13. We do not knowingly collect data from children.
+
+## 8. Changes to This Policy
+We may update this policy to reflect changes in our practices or TikTok's requirements.
+
+## 9. Contact
+For privacy concerns, contact: legendslegecy2@gmail.com
