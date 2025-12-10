@@ -1,0 +1,45 @@
+# Terms of Service for TikTok Auto-Uploader
+
+**Last Updated:** [Date]
+
+## 1. Acceptance of Terms
+By accessing or using the TikTok Auto-Uploader application ("the Application"), you agree to be bound by these Terms of Service. The Application facilitates automated content uploading from your local computer to your TikTok account.
+
+## 2. Description of Service
+The Application provides tools to:
+- Schedule and automate TikTok video uploads from your local device
+- Manage content metadata (captions, hashtags, settings)
+- Interface with TikTok's API for content publishing
+
+This is a personal automation tool designed for individual creators.
+
+## 3. User Responsibilities
+You agree to:
+- Use the Application only with your own TikTok account
+- Comply with all TikTok Community Guidelines (https://www.tiktok.com/community-guidelines)
+- Ensure all uploaded content respects copyright and intellectual property rights
+- Maintain the security of your credentials and local device
+- Not use the Application for spam, illegal content, or harassment
+
+## 4. TikTok API Compliance
+This Application operates under TikTok's Developer Terms:
+- We only access data necessary for uploading your content
+- We do not store your TikTok login credentials
+- We comply with TikTok's Data Security requirements
+- Upload limits respect TikTok's API rate limits
+
+## 5. Limitation of Liability
+The Application is provided "as is." We are not responsible for:
+- Content takedowns or account restrictions by TikTok
+- Loss of data from your local device
+- Issues arising from TikTok API changes
+- Internet connectivity problems during uploads
+
+## 6. Termination
+We may terminate access if you violate these terms or TikTok's policies. You may stop using the Application at any time.
+
+## 7. Changes to Terms
+We reserve the right to modify these terms. Continued use after changes constitutes acceptance.
+
+## 8. Contact
+For questions about these Terms, contact: [Your Email]
