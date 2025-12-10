@@ -1,6 +1,6 @@
 # Terms of Service for TikTok Auto-Uploader
 
-**Last Updated:** [Date]
+**Last Updated:** 10 December 2025
 
 ## 1. Acceptance of Terms
 By accessing or using the TikTok Auto-Uploader application ("the Application"), you agree to be bound by these Terms of Service. The Application facilitates automated content uploading from your local computer to your TikTok account.
